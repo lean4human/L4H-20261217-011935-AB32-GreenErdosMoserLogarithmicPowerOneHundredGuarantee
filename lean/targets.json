@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011935-AB32-GreenErdosMoserLogarithmicPowerOneHundredGuarantee",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "af02d9f31adb7587ba8d598577c5a571dd1cd7092319c0fe3cc38441449fa1f8",
+      "source": {
+        "revision": "177a4c4061be1947447f6f2eaf0313455fd94ce9",
+        "path": "README.md",
+        "sha256": "ae31ab396e6118488b23b7c53a00f0303f11f393d281aebcf659ee7e73ecc97b",
+        "authors": [
+          "Ben Green"
+        ],
+        "locator": "Ben Green, 100 Open Problems, author’s January 2026 update. Section 1, Problem 2, printed pp. 3–4. The question at the foot of p. 3 asks for the hundredth power of the logarithm.",
+        "prior_credit": "Green specified the hundredth-power threshold for the extremum studied by Erdős and Moser. Choi observed the real–integer equivalence. The lower bounds of Sanders and Beker and the upper bound of Ruzsa provide partial progress on the growth question."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $g(n)\\ge(\\log n)^{100}$ hold for all sufficiently large $n$?",
+          "title": "Can the Erdős–Moser sum-free set guarantee reach the hundredth power of the logarithm?",
+          "value": "The concrete threshold specifies a single lower-bound question for the same extremal function as Erdős Problem 787."
+        },
+        "zh": {
+          "statement": "是否对所有充分大的 $n$ 都有 $g(n)\\ge(\\log n)^{100}$？",
+          "title": "Green 对 Erdős–Moser 无和集问题给出的对数一百次幂下界问题",
+          "value": "这一具体阈值给 Erdős 第 787 题研究的同一个极值函数提出了一个下界问题。"
+        }
+      }
+    }
+  }
 }
